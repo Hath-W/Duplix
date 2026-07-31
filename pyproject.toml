@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duplix"
+version = "0.1.0"
+description = "A small desktop tool for finding and recycling duplicate files"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "Send2Trash>=1.8.3,<2",
+]
+
+[project.gui-scripts]
+duplix = "duplix.app:main"
+
+[tool.setuptools.packages.find]
+include = ["duplix*"]
