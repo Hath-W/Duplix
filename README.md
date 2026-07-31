@@ -1,0 +1,2 @@
+this is a app for scan and delete duplicate files in your system. It helps you to free up space by identifying and removing unnecessary duplicates.
+you can choose either to scan one folder to find duplicates within it, or compare two folders to find duplicates between them. The app provides a user-friendly interface and allows you to preview files before deletion to ensure you don't accidentally remove important data.
